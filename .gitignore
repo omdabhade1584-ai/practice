@@ -1,0 +1,25 @@
+# Python virtual environments
+venv/
+*/venv/
+**/venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Environment variables
+.env
+**/.env
+
+# VS Code
+.vscode/
+
+# Backup files
+*.bundle
+
+# Temporary and backup files
+*.bak
+*-backup.txt
+
+Day-2/student_submission/temp.txt
